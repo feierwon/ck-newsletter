@@ -1,0 +1,28 @@
+/**
+ * CK Newsletter — Front-end Form Styles
+ *
+ * Minimal and unstyled by design. BEM class names for easy theming.
+ *
+ * @package CKNewsletter
+ */
+
+.ck-newsletter__message {
+	margin-top: 0.5em;
+}
+
+.ck-newsletter__message:empty {
+	display: none;
+}
+
+.ck-newsletter__message--success {
+	color: #00a32a;
+}
+
+.ck-newsletter__message--error {
+	color: #d63638;
+}
+
+.ck-newsletter__submit:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}

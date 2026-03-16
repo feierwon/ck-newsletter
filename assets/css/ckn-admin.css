@@ -1,0 +1,31 @@
+/**
+ * CK Newsletter — Admin Styles
+ *
+ * @package CKNewsletter
+ */
+
+/* Tab content spacing */
+.ckn-tab-content {
+	margin-top: 20px;
+}
+
+/* Status messages (connection test, list loading) */
+.ckn-status-message {
+	display: inline-block;
+	margin-left: 10px;
+	vertical-align: middle;
+	line-height: 28px;
+}
+
+.ckn-status-message.ckn-status-success {
+	color: #00a32a;
+}
+
+.ckn-status-message.ckn-status-error {
+	color: #d63638;
+}
+
+.ckn-status-message.ckn-status-loading {
+	color: #666;
+	font-style: italic;
+}

@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ck-newsletter/signup",
+	"version": "0.1.0",
+	"title": "CK Newsletter Signup",
+	"category": "widgets",
+	"icon": "email",
+	"description": "A newsletter signup form powered by CK Newsletter.",
+	"textdomain": "ck-newsletter",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonLabel": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js",
+	"style": "ckn-form"
+}
